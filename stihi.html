@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Стихи для души</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            background: #FFF8F0;
+            font-family: -apple-system, sans-serif;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+        .card {
+            background: #fff;
+            border-radius: 20px;
+            max-width: 400px;
+            width: 100%;
+            padding: 32px 24px;
+            text-align: center;
+            box-shadow: 0 4px 24px rgba(0,0,0,0.08);
+        }
+        .card img {
+            width: 200px;
+            height: 200px;
+            border-radius: 16px;
+            object-fit: cover;
+            margin-bottom: 20px;
+        }
+        .card h1 {
+            font-size: 24px;
+            color: #1a1a1a;
+            margin-bottom: 10px;
+        }
+        .card p {
+            font-size: 15px;
+            color: #555;
+            line-height: 1.5;
+            margin-bottom: 16px;
+        }
+        .badge {
+            display: inline-block;
+            background: #E8F5E9;
+            color: #2E7D32;
+            font-size: 13px;
+            font-weight: 600;
+            padding: 6px 14px;
+            border-radius: 20px;
+            margin-bottom: 24px;
+        }
+        .btn-main {
+            display: block;
+            width: 100%;
+            padding: 16px;
+            border: none;
+            border-radius: 12px;
+            background: linear-gradient(135deg, #FF7043, #FF5722);
+            color: #fff;
+            font-size: 17px;
+            font-weight: 600;
+            cursor: pointer;
+            margin-bottom: 12px;
+            text-decoration: none;
+        }
+        .btn-alt {
+            display: block;
+            width: 100%;
+            padding: 14px;
+            border: 2px solid #FF5722;
+            border-radius: 12px;
+            background: transparent;
+            color: #FF5722;
+            font-size: 15px;
+            font-weight: 600;
+            cursor: pointer;
+            margin-bottom: 20px;
+            text-decoration: none;
+        }
+        .hint {
+            font-size: 13px;
+            color: #999;
+        }
+        .hint a {
+            color: #FF5722;
+            text-decoration: none;
+        }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <img src="/images/stihi.png" alt="Стихи для души">
+        <h1>Стихи для души</h1>
+        <p>Асадов, Рубальская и другие любимые поэты. Новый стих каждый день!</p>
+        <div class="badge">Бесплатная подписка</div>
+        <a class="btn-main" href="#" onclick="openMax('https://max.ru/join/acgR0qlRilpuB97Z5imyJ8iC5k-SYbOWnbFP7ZN27n0','open_stihi');return false;">Подписаться в MAX</a>
+        <a class="btn-alt" href="https://max.ru/join/acgR0qlRilpuB97Z5imyJ8iC5k-SYbOWnbFP7ZN27n0" onclick="ym(108286329,'reachGoal','open_stihi');">Открыть через браузер</a>
+        <div class="hint">Нет MAX? <a href="https://max.ru">Скачайте бесплатно</a></div>
+    </div>
+
+    <!-- Yandex.Metrika counter -->
+    <script type="text/javascript">
+        (function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+        m[i].l=1*new Date();
+        for(var j=0;j<document.scripts.length;j++){if(document.scripts[j].src===r){return;}}
+        k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)})
+        (window,document,"script","https://mc.yandex.ru/metrika/tag.js","ym");
+
+        ym(108286329, "init", {
+            clickmap:true,
+            trackLinks:true,
+            accurateTrackBounce:true
+        });
+    </script>
+    <noscript><div><img src="https://mc.yandex.ru/watch/108286329" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+
+    <script>
+        function openMax(url, goal) {
+            ym(108286329, 'reachGoal', goal);
+            var ua = navigator.userAgent || '';
+            if (/android/i.test(ua)) {
+                var path = url.replace('https://max.ru/', '');
+                window.location.href = 'intent://max.ru/' + path + '#Intent;scheme=https;package=ru.oneme.app;end';
+            } else {
+                window.location.href = url;
+            }
+        }
+    </script>
+</body>
+</html>
